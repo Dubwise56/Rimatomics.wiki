@@ -1,0 +1,5 @@
+Rimatomics has a special research system for progressing through all of the content, but it all starts with a standard Rimworld research project found in the Rimatomics tab in the standard research window. Once this project is completed you will be able to build a Rimatomics research bench which unlocks the custom Rimatomics research which has its own window that can be accessed from the main buttons along the bottom, or a tab on the bench itself.
+
+You can build multiple Rimatomics research benches and have a different project running on each one.
+
+The bench has a button to call a Rimatomics trade ship for 1000 silver, this ship carries goods related to Rimatomics including uranium, steel, components, fuel, and even plutonium and warheads. It has a long cooldown so it can't be used too often.
