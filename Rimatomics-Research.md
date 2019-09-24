@@ -1,0 +1,7 @@
+The general idea is that you select a project on the left, then you purchase the project with silver to unlock it, then press the start button to start the project, then work your way through each of the projects individual steps.
+
+There are many different types of project steps, the most basic kind is a normal research step where a researcher has to stand at the bench and work like vanilla research, there can be versions of this that require different skills such as crafting or construction.
+
+There are construction steps where you are required to build certain buildings and set them up in a specific way to complete the task, such as connecting the right kinds of pipes from 1 building to another.
+
+The reactors have a unique construction phase where after constructing the building you will notice the graphic is of an unfinished core with tools laying around, up to 2 constructors must perform more construction work on the core to finish it during this step, it also needs power for the tools.
