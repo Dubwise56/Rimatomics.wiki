@@ -1,4 +1,6 @@
-The general idea is that you select a project on the left, then you purchase the project with silver to unlock it, then press the start button to start the project, then work your way through each of the projects individual steps.
+Access the Rimatomics research window from the main tabs along the bottom or the tab on selected research consoles. You select a project on the left, then you purchase the project with silver to unlock it, then press the start button to start the project, then work your way through each of the projects individual steps until it is completed.
+
+You can run multiple projects at the same time by selecting different benches and pressing start on the project with them selected, active projects are marked with a small white dot on the list.
 
 There are many different types of project steps, the most basic kind is a normal research step where a researcher has to stand at the bench and work like vanilla research, there can be versions of this that require different skills such as crafting or construction.
 
