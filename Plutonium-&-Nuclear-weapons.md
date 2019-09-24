@@ -6,3 +6,6 @@ Nuclear fuel from a reactor can be processed in a plutonium processor once it re
 
 You can complete a research project to upgrade the range on nukes, then you can nuke anywhere on the planet.
 
+**How long does the fallout on the world last?**
+Each one lasts anywhere from 2-40 days, any maps that are under a cloud of fallout will have the in-map radioactive fallout
+
