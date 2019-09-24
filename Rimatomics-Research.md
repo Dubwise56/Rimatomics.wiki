@@ -7,3 +7,5 @@ There are many different types of project steps, the most basic kind is a normal
 There are construction steps where you are required to build certain buildings and set them up in a specific way to complete the task, such as connecting the right kinds of pipes from 1 building to another.
 
 The reactors have a unique construction phase where after constructing the building you will notice the graphic is of an unfinished core with tools laying around, up to 2 constructors must perform more construction work on the core to finish it during this step, it also needs power for the tools.
+
+Some upgrade projects for energy weapons such as ERS are blueprint upgrades, meaning once completed any new weapons built will have those upgrades by default, but existing weapons will need to be manually upgraded.
