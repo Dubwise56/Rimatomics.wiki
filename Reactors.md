@@ -1,10 +1,10 @@
-**How do i use the reactor UI?**
+A containment room is simply a room that you put the radioactive parts of a reactor system in. For example it could contain your core, a storage pool placed very close to the core to reduce transfer time, fuel processors, and a stockpile of fresh fuel, the room would have fireproof floors doors and walls, fire suppression systems, and enough space and/or walls to minimize exposure to people outside during fuel transfer. Reactor workers should ideally wear full radiation suits, be given iodine pills, and be locked into the containment room until the fuel transfer is complete. If the containment room is inside a mountain then it can also be kept below 0 to reduce the chance of bugs spawning.
 
+**How do i use the reactor UI?**
+From a cold start you need to designate slots to install fuel, once installed hit the start button, then slowly increase the flux to the desired level while monitoring temps by using the flux control or the flux nudge bars, the nudge bar changes the flux by a small constant amount while you hold it.
 ![](https://i.imgur.com/Yuui2Iq.png)
 
 **What is a reactor containment room, why do i need it, and what goes inside?**
-
-A containment room is simply a room that you put the radioactive parts of a reactor system in. For example it could contain your core, a storage pool placed very close to the core to reduce transfer time, fuel processors, and a stockpile of fresh fuel, the room would have fireproof floors doors and walls, fire suppression systems, and enough space and/or walls to minimize exposure to people outside during fuel transfer. Reactor workers should ideally wear full radiation suits, be given iodine pills, and be locked into the containment room until the fuel transfer is complete. If the containment room is inside a mountain then it can also be kept below 0 to reduce the chance of bugs spawning.
 
 **Why can't I load fuel into my reactor?**
 
