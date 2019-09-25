@@ -1,3 +1,9 @@
+**How do i setup PPC's properly without exploding half of my base from a short circuit?**
+
+This screenshot shows an example of how PPC's should be used, the weapons system including the PPC's has its own power net which is separate from the rest of the base and is supplied power from dedicated transformers.
+![](https://imgur.com/jFaT2oz)
+
+
 **Why can't my Punisher shoot anything?**
 
 You may not have enough energy in your PPC's, you might be missing a TACS, or their magazine may be empty.
