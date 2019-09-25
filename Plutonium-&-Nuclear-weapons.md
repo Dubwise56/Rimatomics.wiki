@@ -12,3 +12,6 @@ You can complete a research project to upgrade the range on nukes, then you can 
 
 Each one lasts anywhere from 2-40 days, any maps that are under a cloud of fallout will have the in-map radioactive fallout
 
+**Why do i lose relations with allies when i detonate nukes on enemies**
+
+Because even though you are eliminating an enemy nukes are still a weapon of mass destruction that results in fallout, fear, and refugees with horrific injuries.
