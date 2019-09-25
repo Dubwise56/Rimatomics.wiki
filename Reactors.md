@@ -1,3 +1,7 @@
+**How do i use the reactor UI?**
+
+![](https://i.imgur.com/Yuui2Iq.png)
+
 **What is a reactor containment room, why do i need it, and what goes inside?**
 
 A containment room is simply a room that you put the radioactive parts of a reactor system in. For example it could contain your core, a storage pool placed very close to the core to reduce transfer time, fuel processors, and a stockpile of fresh fuel, the room would have fireproof floors doors and walls, fire suppression systems, and enough space and/or walls to minimize exposure to people outside during fuel transfer. Reactor workers should ideally wear full radiation suits, be given iodine pills, and be locked into the containment room until the fuel transfer is complete. If the containment room is inside a mountain then it can also be kept below 0 to reduce the chance of bugs spawning.
