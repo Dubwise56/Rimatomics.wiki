@@ -1,0 +1,13 @@
+**Why can't my Punisher shoot anything?**
+
+You may not have enough energy in your PPC's, you might be missing a TACS, or their magazine may be empty.
+
+Punishers also require line of sight to targets that are in their map, this is because the velocity of the sabot rounds is too high to arc them over walls like mortars do, they can however shoot over walls if they are doing a fire mission on another map.
+
+**How does the ADS work and what is it useful for?**
+
+The ADS can fire a beam of microwaves through walls and cause pawns in a large area to flee in the opposite direction, this can be extremely useful for crowd control or herding enemies into positions that makes it easy for other weapons to target them.
+
+**Why wont it let me upgrade my energy weapons?**
+
+Some of the upgrade projects are blueprint upgrades which means any new weapons built will have those upgrades by default.
