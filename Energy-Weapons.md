@@ -11,3 +11,7 @@ The ADS can fire a beam of microwaves through walls and cause pawns in a large a
 **Why wont it let me upgrade my energy weapons?**
 
 Some of the upgrade projects are blueprint upgrades which means any new weapons built will have those upgrades by default.
+
+**Why isn't the drop pod scrambler on the TACS working?**
+
+What should happen is when drop pods attempt to land in the middle of your base then the scrambler will try to force them to the edge of the map instead, but if the TACS couldn't pull enough power from any connected PPC's it might fail and send you a letter explaining how much power it required.
